@@ -367,7 +367,7 @@ function initEventListeners() {
       });
 
       if (result.success) {
-        setStatus(`Solved in ${result.time_seconds}s (${result.stm_length} STM moves)!`);
+        setStatus(`Solved in ${result.time_seconds}s (${result.stm_length} ETM moves)!`);
         displaySolution(result);
         startPlayback();
       } else {
