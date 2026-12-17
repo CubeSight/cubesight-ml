@@ -457,6 +457,15 @@ def parse_args() -> argparse.Namespace:
         default=None,
         help="Optional experiment name tag overriding per-stage exp_name.",
     )
+    parser.add_argument(
+        "--move_penalties",
+        type=str,
+        default=None,
+        help=(
+            "Override per-stage move_penalties (path to JSON file, inline "
+            "JSON dict, or 'none' to disable penalties)."
+        ),
+    )
     return parser.parse_args()
 
 
@@ -469,6 +478,12 @@ def main() -> None:
         cfg = deepcopy(STAGE_CONFIGS[stage_name])
         if args.exp_name is not None:
             cfg["exp_name"] = args.exp_name
+        if args.move_penalties is not None:
+            cfg["move_penalties"] = (
+                None
+                if args.move_penalties.lower() == "none"
+                else args.move_penalties
+            )
 
         save_dir = train_single_stage(cfg, batch_timestamp=batch_timestamp)
         completed_dirs[stage_name] = save_dir
