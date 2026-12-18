@@ -5,7 +5,9 @@
       "algorithms": [
         "R U2 R2 F R F' U2 R' F R F'",
         "y R U' R2 D' r U' r' D R2 U R'",
-        "f R U R' U' R f' U' r' U' R U M'"
+        "f R U R' U' R f' U' r' U' R U M'",
+        "L' U2 L2 F' L' F U2 L F' L' F",
+        "R' U' F R' F' R2 U R f' U' f"
       ]
     },
     "OLL 2": {
@@ -13,7 +15,9 @@
       "algorithms": [
         "y' R U' R2 D' r U r' D R2 U R'",
         "F R U R' U' S R U R' U' f'",
-        "y r U r' U2 R U2 R' U2 r U' r'"
+        "y r U r' U2 R U2 R' U2 r U' r'",
+        "F R U R' U' F' f R U R' U' f'",
+        "y2 f U R U' R' S' U R U' R' F'"
       ]
     },
     "OLL 3": {
@@ -21,7 +25,9 @@
       "algorithms": [
         "y' f R U R' U' f' U' F R U R' U' F'",
         "y R' F2 R2 U2 R' F R U2 R2 F2 R",
-        "r' R2 U R' U r U2 r' U M'"
+        "r' R2 U R' U r U2 r' U M'",
+        "M R U R' U r U2 r' U M'",
+        "f U R U' R' S' R' F' R U R U' R'"
       ]
     },
     "OLL 4": {
@@ -29,7 +35,9 @@
       "algorithms": [
         "y' R' F2 R2 U2 R' F' R U2 R2 F2 R",
         "y' f R U R' U' f' U F R U R' U' F'",
-        "R' F R F' U' S R' U' R U R S'"
+        "R' F R F' U' S R' U' R U R S'",
+        "y F U R U' R' F' U' F R U R' U' F'",
+        "l L2 U' L U' l' U2 l U' M'"
       ]
     },
     "OLL 5": {
@@ -37,7 +45,9 @@
       "algorithms": [
         "r' U2 R U R' U r",
         "y2 l' U2 L U L' U l",
-        "y2 R' F2 r U r' F R"
+        "y2 R' F2 r U r' F R",
+        "y2 R' F2 L F L' F R",
+        "y B' R2 F R F' R B"
       ]
     },
     "OLL 6": {
@@ -45,7 +55,9 @@
       "algorithms": [
         "r U2 R' U' R U' r'",
         "F U' R2 D R' U' R D' R2 U F'",
-        "y2 l U2 L' U' L U' l'"
+        "y2 l U2 L' U' L U' l'",
+        "L F2 l' U' l F' L'",
+        "y' F R2 B' R' B R' F'"
       ]
     },
     "OLL 7": {
@@ -53,7 +65,9 @@
       "algorithms": [
         "r U R' U R U2 r'",
         "S' R U R' U R U2 R' U S",
-        "L' U2 L U2 L F' L' F"
+        "L' U2 L U2 L F' L' F",
+        "y2 f R U R' U' f' y2 F R' F' r U R U' r'",
+        "y2 l U L' U L U2 l'"
       ]
     },
     "OLL 8": {
@@ -61,7 +75,9 @@
       "algorithms": [
         "y2 r' U' R U' R' U2 r",
         "l' U' L U' L' U2 l",
-        "R U2 R' U2 R' F R F'"
+        "R U2 R' U2 R' F R F'",
+        "R' F' r U' r' F2 R",
+        "S L' U' L U' L' U2 L U' S'"
       ]
     },
     "OLL 9": {
@@ -69,7 +85,9 @@
       "algorithms": [
         "y R U R' U' R' F R2 U R' U' F'",
         "R U2 R' U' S' R U' R' S",
-        "y' L' U' L U' L F' L' F L' U2 L"
+        "y' L' U' L U' L F' L' F L' U2 L",
+        "y2 F' U' F r U' r' U r U r'",
+        "M R U2 R' U' R U' R' U' M'"
       ]
     },
     "OLL 10": {
@@ -77,7 +95,9 @@
       "algorithms": [
         "R U R' U R' F R F' R U2 R'",
         "y F U F' R' F R U' R' F' R",
-        "y2 L' U' L U L F' L2 U' L U F"
+        "y2 L' U' L U L F' L2 U' L U F",
+        "y M' R' U2 R U R' U R U M",
+        "y R' U2 R U S' R' U R S"
       ]
     },
     "OLL 11": {
@@ -85,7 +105,9 @@
       "algorithms": [
         "r' R2 U R' U R U2 R' U M'",
         "y2 r U R' U R' F R F' R U2 r'",
-        "M R U R' U R U2 R' U M'"
+        "M R U R' U R U2 R' U M'",
+        "S R U R' U R U2 R' U2 S'",
+        "y2 S' U2 R U R' U R U2 R' S"
       ]
     },
     "OLL 12": {
@@ -93,7 +115,9 @@
       "algorithms": [
         "y' M' R' U' R U' R' U2 R U' M",
         "F R U R' U' F' U F R U R' U' F'",
-        "y' S R' U' R U' R' U2 R U2 S'"
+        "y' S R' U' R U' R' U2 R U2 S'",
+        "y M L' U' L U' L' U2 L U' M'",
+        "y l L2 U' L U' L' U2 L U' M'"
       ]
     },
     "OLL 13": {
@@ -101,7 +125,9 @@
       "algorithms": [
         "F U R U2 R' U' R U R' F'",
         "F U R U' R2 F' R U R U' R'",
-        "r U' r' U' r U r' F' U F"
+        "r U' r' U' r U r' F' U F",
+        "y2 f R U R2 U' R' U R U' f'",
+        "r U' r' U' r U r' y L' U L"
       ]
     },
     "OLL 14": {
@@ -109,7 +135,9 @@
       "algorithms": [
         "R' F R U R' F' R F U' F'",
         "r U R' U' r' F R2 U R' U' F'",
-        "l' U l U l' U' l F U' F'"
+        "l' U l U l' U' l F U' F'",
+        "S R U R' U' R' F R2 U R' U' f'",
+        "R' F R U R' F' R y L U' L'"
       ]
     },
     "OLL 15": {
@@ -117,7 +145,9 @@
       "algorithms": [
         "r' U' r R' U' R U r' U r",
         "y2 l' U' l L' U' L U l' U l",
-        "r' U' M' U' R U r' U r"
+        "r' U' M' U' R U r' U r",
+        "y2 R' F' R L' U' L U R' F R",
+        "y2 R' F' R r' F' r U R' F R"
       ]
     },
     "OLL 16": {
@@ -125,7 +155,9 @@
       "algorithms": [
         "r U r' R U R' U' r U' r'",
         "r U M U R' U' r U' r'",
-        "y2 R' F R U R' U' F' R U' R' U2 R"
+        "y2 R' F R U R' U' F' R U' R' U2 R",
+        "y2 l U l' L U L' U' l U' l'",
+        "R U' R' S R U' R' U S' U2 R U' R'"
       ]
     },
     "OLL 17": {
@@ -133,7 +165,9 @@
       "algorithms": [
         "R U R' U R' F R F' U2 R' F R F'",
         "y2 F R' F' R U S' R U' R' S",
-        "y2 F R' F' R2 r' U R U' R' U' M'"
+        "y2 F R' F' R2 r' U R U' R' U' M'",
+        "y' F' r U r' U' S r' F r S'",
+        "y' f R U R' U' f' U R U R' U' R' F R F'"
       ]
     },
     "OLL 18": {
@@ -141,7 +175,9 @@
       "algorithms": [
         "y R U2 R2 F R F' U2 M' U R U' r'",
         "r U R' U R U2 r2 U' R U' R' U2 r",
-        "y F S' R U' R' S R U2 R' U' F'"
+        "y F S' R U' R' S R U2 R' U' F'",
+        "R D r' U' r D' R' U' R2 F R F' R",
+        "y' r' U' R U M' U' R2 F R F' U R"
       ]
     },
     "OLL 19": {
@@ -149,7 +185,9 @@
       "algorithms": [
         "y S' R U R' S U' R' F R F'",
         "M U R U R' U' M' R' F R F'",
-        "R' U2 F R U R' U' F2 U2 F R"
+        "R' U2 F R U R' U' F2 U2 F R",
+        "r' R U R U R' U' r R2 F R F'",
+        "r' R U R U R' U' M' R' F R F'"
       ]
     },
     "OLL 20": {
@@ -157,7 +195,9 @@
       "algorithms": [
         "r U R' U' M2 U R U' R' U' M'",
         "M' U2 M U2 M' U M U2 M' U2 M",
-        "S' R U R' S U' M' U R U' r'"
+        "S' R U R' S U' M' U R U' r'",
+        "S R' U' R U R U R U' R' S'",
+        "M U R U R' U' M2 U R U' r'"
       ]
     },
     "OLL 21": {
@@ -165,7 +205,9 @@
       "algorithms": [
         "R U R' U R U' R' U R U2 R'",
         "y R U2 R' U' R U R' U' R U' R'",
-        "y F R U R' U' R U R' U' R U R' U' F'"
+        "y F R U R' U' R U R' U' R U R' U' F'",
+        "R' U' R U' R' U R U' R' U2 R",
+        "y F U R U' R' U R U' R' U R U' R' F'"
       ]
     },
     "OLL 22": {
@@ -173,7 +215,9 @@
       "algorithms": [
         "R U2 R2 U' R2 U' R2 U2 R",
         "f R U R' U' S' R U R' U' F'",
-        "R' U2 R2 U R2 U R2 U2 R'"
+        "R' U2 R2 U R2 U R2 U2 R'",
+        "f R U R' U' f' F R U R' U' F'",
+        "y2 r' F2 r2 B r2 F r2 B2 r'"
       ]
     },
     "OLL 23": {
@@ -181,7 +225,9 @@
       "algorithms": [
         "R2 D R' U2 R D' R' U2 R'",
         "y2 R2 D' R U2 R' D R U2 R",
-        "R U R' U R U2 R2 U' R U' R' U2 R"
+        "R U R' U R U2 R2 U' R U' R' U2 R",
+        "y R U R' U' R U' R' U2 R U' R' U2 R U R'",
+        "y' R U2 R' U' R U' R' L' U2 L U L' U L"
       ]
     },
     "OLL 24": {
@@ -189,7 +235,9 @@
       "algorithms": [
         "r U R' U' r' F R F'",
         "y2 R' F' r U R U' r' F",
-        "y R U R D R' U' R D' R2"
+        "y R U R D R' U' R D' R2",
+        "y' x' R U R' D R U' R' D' x",
+        "y' R' U' R' D' R U R' D R2"
       ]
     },
     "OLL 25": {
@@ -197,7 +245,9 @@
       "algorithms": [
         "R U2 R D R' U2 R D' R2",
         "y F' r U R' U' r' F R",
-        "F R' F' r U R U' r'"
+        "F R' F' r U R U' r'",
+        "x R' U R D' R' U' R D x'",
+        "R' F R B' R' F' R B"
       ]
     },
     "OLL 26": {
@@ -205,7 +255,9 @@
       "algorithms": [
         "y R U2 R' U' R U' R'",
         "R' U' R U' R' U2 R",
-        "y2 L' U' L U' L' U2 L"
+        "y2 L' U' L U' L' U2 L",
+        "y2 L' U R U' L U R'",
+        "R' U L U' R U L'"
       ]
     },
     "OLL 27": {
@@ -213,7 +265,9 @@
       "algorithms": [
         "R U R' U R U2 R'",
         "y' R' U2 R U R' U R",
-        "y L' U2 L U L' U L"
+        "y L' U2 L U L' U L",
+        "y2 L U L' U L U2 L'",
+        "R U' L' U R' U' L"
       ]
     },
     "OLL 28": {
@@ -221,7 +275,9 @@
       "algorithms": [
         "r U R' U' M U R U' R'",
         "r U R' U' r' R U R U' R'",
-        "R' F R S R' F' R S'"
+        "R' F R S R' F' R S'",
+        "y2 M' U M U2 M' U M",
+        "M U M' U2 M U M'"
       ]
     },
     "OLL 29": {
@@ -229,7 +285,9 @@
       "algorithms": [
         "r2 D' r U r' D r2 U' r' U' r",
         "y R U R' U' R U' R' F' U' F R U R'",
-        "y S' R U R' U' R' F R F' U S"
+        "y S' R U R' U' R' F R F' U S",
+        "M U R U R' U' R' F R F' M'",
+        "y l D l' U l D' l2 U l U' l' U' l"
       ]
     },
     "OLL 30": {
@@ -237,7 +295,9 @@
       "algorithms": [
         "y2 F U R U2 R' U' R U2 R' U' F'",
         "y' r' D' r U' r' D r2 U' r' U r U r'",
-        "y2 F R' F R2 U' R' U' R U R' F2"
+        "y2 F R' F R2 U' R' U' R U R' F2",
+        "y S' R' U' R f R' U R U' F'",
+        "y' R U R' U' R' F R2 U' R' U' R U R' U R U' R' F'"
       ]
     },
     "OLL 31": {
@@ -245,7 +305,9 @@
       "algorithms": [
         "R' U' F U R U' R' F' R",
         "y S R U R' U' f' U' F",
-        "y2 S' L' U' L U L F' L' f"
+        "y2 S' L' U' L U L F' L' f",
+        "y' F R' F' R U R U R' U' R U' R'",
+        "y2 S' r' F' r U r U' r' f"
       ]
     },
     "OLL 32": {
@@ -253,7 +315,9 @@
       "algorithms": [
         "S R U R' U' R' F R f'",
         "y2 L U F' U' L' U L F L'",
-        "R U B' U' R' U R B R'"
+        "R U B' U' R' U R B R'",
+        "y' R' F R F' U' r U' r' U r U r'",
+        "y2 x' R U' R' D R U R U' R' U R' D' x"
       ]
     },
     "OLL 33": {
@@ -261,7 +325,9 @@
       "algorithms": [
         "R U R' U' R' F R F'",
         "y2 L' U' L U L F' L' F",
-        "y2 r' F' r U r U' r' F"
+        "y2 r' F' r U r U' r' F",
+        "R U R' F' U' F R U' R'",
+        "y r U r D r' U' r D' r2"
       ]
     },
     "OLL 34": {
@@ -269,7 +335,9 @@
       "algorithms": [
         "y f R f' U' r' U' R U M'",
         "y2 R U R2 U' R' F R U R U' F'",
-        "F R U R' U' R' F' r U R U' r'"
+        "F R U R' U' R' F' r U R U' r'",
+        "y2 R U R' U' B' R' F R F' B",
+        "y2 R U R' U' y' r' U' R U M'"
       ]
     },
     "OLL 35": {
@@ -277,7 +345,9 @@
       "algorithms": [
         "R U2 R2 F R F' R U2 R'",
         "f R U R' U' f' R U R' U R U2 R'",
-        "R U2 R' d' R' F R U' R' F' R"
+        "R U2 R' d' R' F R U' R' F' R",
+        "y L' U2 L2 F' L' F L' U2 L",
+        "y' R' U' F R' F' R2 U' R' U2 R"
       ]
     },
     "OLL 36": {
@@ -285,7 +355,9 @@
       "algorithms": [
         "y R U R2 F' U' F U R2 U2 R'",
         "y2 L' U' L U' L' U L U L F' L' F",
-        "y2 R U R' F' R U R' U' R' F R U' R' F R F'"
+        "y2 R U R' F' R U R' U' R' F R U' R' F R F'",
+        "R U R' U' F' U2 F U R U R'",
+        "y2 R' F' U' F2 U R U' R' F' R"
       ]
     },
     "OLL 37": {
@@ -293,7 +365,9 @@
       "algorithms": [
         "F R' F' R U R U' R'",
         "F R U' R' U' R U R' F'",
-        "y F' r U r' U' r' F r"
+        "y F' r U r' U' r' F r",
+        "R F R2 F' R U R2 U' R2",
+        "y F' L' U L U L' U' L F"
       ]
     },
     "OLL 38": {
@@ -301,7 +375,9 @@
       "algorithms": [
         "R U R' U R U' R' U' R' F R F'",
         "y F R U' R' S U' R U R' f'",
-        "r U R' U' r' F R U R U' R' F'"
+        "r U R' U' r' F R U R U' R' F'",
+        "y2 L U L' U L U' L' U' L' B L B'",
+        "y2 R U R' U R U2 R' U F R U R' U' F'"
       ]
     },
     "OLL 39": {
@@ -309,7 +385,9 @@
       "algorithms": [
         "y' f' r U r' U' r' F r S",
         "y' R U R' F' U' F U R U2 R'",
-        "y L F' L' U' L U F U' L'"
+        "y L F' L' U' L U F U' L'",
+        "y' f' L F L' U' L' U L S",
+        "F R' F' U' F U R U' F'"
       ]
     },
     "OLL 40": {
@@ -317,7 +395,9 @@
       "algorithms": [
         "y R' F R U R' U' F' U R",
         "y' f R' F' R U R U' R' S'",
-        "R r D r' U r D' r' U' R'"
+        "R r D r' U r D' r' U' R'",
+        "y' L' U' L F U F' U' L' U2 L",
+        "y R U R' F' U' F R U R' U' R U' R'"
       ]
     },
     "OLL 41": {
@@ -325,7 +405,9 @@
       "algorithms": [
         "y2 R U R' U R U2 R' F R U R' U' F'",
         "y2 F U R2 D R' U' R D' R2 F'",
-        "y' S U' R' F' U' F U R S'"
+        "y' S U' R' F' U' F U R S'",
+        "M U' F' L' U' L U F M'",
+        "y2 R' F' U' F R S' R' U R S"
       ]
     },
     "OLL 42": {
@@ -333,7 +415,9 @@
       "algorithms": [
         "R' U' R U' R' U2 R F R U R' U' F'",
         "y F S' R U R' U' F' U S",
-        "y R' F R F' R' F R F' R U R' U' R U R'"
+        "y R' F R F' R' F R F' R U R' U' R U R'",
+        "y R' U' F2 u' R U R' D R2 B",
+        "y F R' F' R U2 R' U' R2 U' R2 U2 R"
       ]
     },
     "OLL 43": {
@@ -341,7 +425,9 @@
       "algorithms": [
         "y R' U' F' U F R",
         "y2 F' U' L' U L F",
-        "f' L' U' L U f"
+        "f' L' U' L U f",
+        "B' U' R' U R B",
+        "y' r' F' U' F U r"
       ]
     },
     "OLL 44": {
@@ -349,7 +435,9 @@
       "algorithms": [
         "f R U R' U' f'",
         "y2 F U R U' R' F'",
-        "y R U B U' B' R'"
+        "y R U B U' B' R'",
+        "y' L U F U' F' L'",
+        "y2 x U' L U2 R' U' M U' L' U L U2 R U2 R'"
       ]
     },
     "OLL 45": {
@@ -357,7 +445,9 @@
       "algorithms": [
         "F R U R' U' F'",
         "y R' F' U' F U R",
-        "y2 f U R U' R' f'"
+        "y2 f U R U' R' f'",
+        "y2 F' L' U' L U F",
+        "f' U' L' U L f"
       ]
     },
     "OLL 46": {
@@ -365,7 +455,9 @@
       "algorithms": [
         "R' U' R' F R F' U R",
         "R' F' U' F R U' R' U2 R",
-        "y F R U R' U' F' U' R U R' U R U2 R'"
+        "y F R U R' U' F' U' R U R' U R U2 R'",
+        "l' U2 L2 F' L' F U L' U l",
+        "y2 r' U' F R' F' R U r"
       ]
     },
     "OLL 47": {
@@ -373,7 +465,9 @@
       "algorithms": [
         "y' F R' F' R U2 R U' R' U R U2 R'",
         "F' L' U' L U L' U' L U F",
-        "R' U' R' F R F' R' F R F' U R"
+        "R' U' R' F R F' R' F R F' U R",
+        "y' R' F' U' F U F' U' F U R",
+        "y2 f' U' L' U L U' L' U L f"
       ]
     },
     "OLL 48": {
@@ -381,7 +475,9 @@
       "algorithms": [
         "F R U R' U' R U R' U' F'",
         "y2 f U R U' R' U R U' R' f'",
-        "F l F l' U' l F l' U' F'"
+        "F l F l' U' l F l' U' F'",
+        "R U2 R' U' R U R' U2 R' F R F'",
+        "L U L F' L' F L F' L' F U' L'"
       ]
     },
     "OLL 49": {
@@ -389,7 +485,9 @@
       "algorithms": [
         "y2 r U' r2 U r2 U r2 U' r",
         "l U' l2 U l2 U l2 U' l",
-        "R B' R2 F R2 B R2 F' R"
+        "R B' R2 F R2 B R2 F' R",
+        "y2 R' F R' F' R2 U2 B' R B R'",
+        "y F R' F2 R U2 R U2 R' F"
       ]
     },
     "OLL 50": {
@@ -397,7 +495,9 @@
       "algorithms": [
         "r' U r2 U' r2 U' r2 U r'",
         "y2 R' F R2 B' R2 F' R2 B R'",
-        "y' R U2 R' U' R U' R' F R U R' U' F'"
+        "y' R U2 R' U' R U' R' F R U R' U' F'",
+        "y2 l' U l2 U' l2 U' l2 U l'",
+        "R U R2 F R F' U F R' F' R"
       ]
     },
     "OLL 51": {
@@ -405,7 +505,9 @@
       "algorithms": [
         "y2 F U R U' R' U R U' R' F'",
         "f R U R' U' R U R' U' f'",
-        "y' R' U' R' F R F' R U' R' U2 R"
+        "y' R' U' R' F R F' R U' R' U2 R",
+        "y r' F' U' F U F' U' F U r",
+        "y R' U2 R U R' F R' F' R U R"
       ]
     },
     "OLL 52": {
@@ -413,7 +515,9 @@
       "algorithms": [
         "y2 R' F' U' F U' R U R' U R",
         "R U R' U R U' B U' B' R'",
-        "R U R' U R d' R U' R' F'"
+        "R U R' U R d' R U' R' F'",
+        "R U R' U R U' y R U' R' F'",
+        "R' U' R U' R' U F' U F R"
       ]
     },
     "OLL 53": {
@@ -421,7 +525,9 @@
       "algorithms": [
         "r' U' R U' R' U R U' R' U2 r",
         "y r' U2 R U R' U' R U R' U r",
-        "y2 l' U' L U' L' U L U' L' U2 l"
+        "y2 l' U' L U' L' U L U' L' U2 l",
+        "y' l' U2 L U L' U' L U L' U l",
+        "y2 R' F' r U' r' F r U' r' F2 R"
       ]
     },
     "OLL 54": {
@@ -429,7 +535,9 @@
       "algorithms": [
         "r U R' U R U' R' U R U2 r'",
         "y' r U2 R' U' R U R' U' R U' r'",
-        "y' r U r' R U R' U' R U R' U' r U' r'"
+        "y' r U r' R U R' U' R U R' U' r U' r'",
+        "y2 l U L' U L U' L' U L U2 l'",
+        "y' x U' L U2 R' U' M U' L' U L U R U R' U' R U' R'"
       ]
     },
     "OLL 55": {
@@ -437,7 +545,9 @@
       "algorithms": [
         "y R' F U R U' R2 F' R2 U R' U' R",
         "y R' F R U R U' R2 F' R2 U' R' U R U R'",
-        "R U2 R2 U' R U' R' U2 F R F'"
+        "R U2 R2 U' R U' R' U2 F R F'",
+        "r U2 R2 F R F' U2 r' F R F'",
+        "y F U' R2 D R' U2 R D' R2 U F'"
       ]
     },
     "OLL 56": {
@@ -445,7 +555,9 @@
       "algorithms": [
         "r U r' U R U' R' U R U' R' r U' r'",
         "r U r' U R U' R' M' U R U2 r'",
-        "F R U R' U' R F' r U R' U' r'"
+        "F R U R' U' R F' r U R' U' r'",
+        "r' U' r U' R' U R U' R' U R r' U r",
+        "f R U R' U' F' R U R' U' R' F R f'"
       ]
     },
     "OLL 57": {
@@ -453,7 +565,9 @@
       "algorithms": [
         "R U R' U' M' U R U' r'",
         "y R U' R' S' R U R' S",
-        "y R U R' S' R U' R' S"
+        "y R U R' S' R U' R' S",
+        "R U R' U' R' r U R U' r'",
+        "y S R' F R S' R' F' R"
       ]
     }
   },
@@ -463,7 +577,9 @@
       "algorithms": [
         "x R' U R' D2 R U' R' D2 R2 x'",
         "y' x L2 D2 L' U' L D2 L' U L'",
-        "l' U R' D2 R U' R' D2 R2 x'"
+        "l' U R' D2 R U' R' D2 R2 x'",
+        "y x' R2 D2 R' U' R D2 R' U R' x",
+        "y' r U r' U' r' F r2 U' r' U' r U r' F'"
       ]
     },
     "Ab": {
@@ -471,7 +587,9 @@
       "algorithms": [
         "x R2 D2 R U R' D2 R U' R x'",
         "y' x L U' L D2 L' U L D2 L2",
-        "y x' R U' R D2 R' U R D2 R2 x"
+        "y x' R U' R D2 R' U R D2 R2 x",
+        "R' B' R U' R D R' U R D' R2 B R",
+        "y2 x' L2 D2 L U L' D2 L U' L"
       ]
     },
     "E": {
@@ -479,7 +597,9 @@
       "algorithms": [
         "y x' R U' R' D R U R' D' R U R' D R U' R' D' x",
         "y R' U' R' D' R U' R' D R U R' D' R U R' D R2",
-        "R2 U F' R' U R U' R' U R U' R' U R U' F U' R2"
+        "R2 U F' R' U R U' R' U R U' R' U R U' F U' R2",
+        "y x' L' U L D' L' U' L D L' U' L D' L' U L D",
+        "r U R U' r' F R' F' r U R' U' r' F R F'"
       ]
     },
     "F": {
@@ -487,7 +607,9 @@
       "algorithms": [
         "y R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R",
         "y R' F R f' R' F R2 U R' U' R' F' R2 U R' S",
-        "R' U R U' R2 F' U' F U R F R' F' R2"
+        "R' U R U' R2 F' U' F U R F R' F' R2",
+        "y R2 F R F' R' U' F' U F R2 U R' U' R",
+        "M' U2 L F' R U2 r' U r' R2 U2 R2 F'"
       ]
     },
     "Ga": {
@@ -495,7 +617,9 @@
       "algorithms": [
         "R2 U R' U R' U' R U' R2 D U' R' U R D'",
         "y R U R' F' R U R' U' R' F R U' R' F R2 U' R' U' R U R' F'",
-        "R2 u R' U R' U' R u' R2 F' U F"
+        "R2 u R' U R' U' R u' R2 F' U F",
+        "L2 F2 L' U2 L' U2 L F' L' U' L U L F' L2",
+        "R2 u R' U R' U' R u' R2 y' R' U R"
       ]
     },
     "Gb": {
@@ -503,7 +627,9 @@
       "algorithms": [
         "D R' U' R U D' R2 U R' U R U' R U' R2",
         "R' U' R U D' R2 U R' U R U' R U' R2 D",
-        "y F' U' F R2 u R' U R U' R u' R2"
+        "y F' U' F R2 u R' U R U' R u' R2",
+        "R' d' F R2 u R' U R U' R u' R2",
+        "R U R' F' R U R' U' R' F R U' R' U2 R U R U' R2 U2 R"
       ]
     },
     "Gc": {
@@ -511,7 +637,9 @@
       "algorithms": [
         "R2 U' R U' R U R' U R2 D' U R U' R' D",
         "y2 R2 F2 R U2 R U2 R' F R U R' U' R' F R2",
-        "D R2 U' R U' R U R' U R2 D' U R U' R'"
+        "D R2 U' R U' R U R' U R2 D' U R U' R'",
+        "R2 u' R U' R U R' u R2 f R' f'",
+        "y2 L2 U' L U' L U L' U L2 D' U L U' L' D"
       ]
     },
     "Gd": {
@@ -519,7 +647,9 @@
       "algorithms": [
         "R U R' U' D R2 U' R U' R' U R' U R2 D'",
         "D' R U R' U' D R2 U' R U' R' U R' U R2",
-        "R U R' y' R2 u' R U' R' U R' u R2"
+        "R U R' y' R2 u' R U' R' U R' u R2",
+        "y R2 F' R U R U' R' F' R U2 R' U2 R' F2 R2",
+        "y' f R f' R2 u' R U' R' U R' u R2"
       ]
     },
     "H": {
@@ -527,7 +657,9 @@
       "algorithms": [
         "M2 U M2 U2 M2 U M2",
         "M2 U' M2 U2 M2 U' M2",
-        "R2 S2 R2 U' R2 S2 R2"
+        "R2 S2 R2 U' R2 S2 R2",
+        "M2 U2 M2 U M2 U2 M2",
+        "M2 U2 M2 U' M2 U2 M2"
       ]
     },
     "Ja": {
@@ -535,7 +667,9 @@
       "algorithms": [
         "y2 x R2 F R F' R U2 r' U r U2 x'",
         "L' U' L F L' U' L U L F' L2 U L",
-        "y R' U L' U2 R U' R' U2 R L"
+        "y R' U L' U2 R U' R' U2 R L",
+        "R U' L' U R' U2 L U' L' U2 L",
+        "y2 r R2 F R F' R U2 r' U r U2 r'"
       ]
     },
     "Jb": {
@@ -543,7 +677,9 @@
       "algorithms": [
         "R U R' F' R U R' U' R' F R2 U' R'",
         "R U2 R' U' R U2 L' U R' U' L",
-        "r' F R F' r U2 R' U R U2 R'"
+        "r' F R F' r U2 R' U R U2 R'",
+        "L' U R U' L U2 R' U R U2 R'",
+        "R U2 R' U' R U2 r' F R' F' r"
       ]
     },
     "Na": {
@@ -551,7 +687,9 @@
       "algorithms": [
         "R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'",
         "F' R U R' U' R' F R2 F U' R' U' R U F' R'",
-        "R F U' R' U R U F' R2 F' R U R U' R' F"
+        "R F U' R' U R U F' R2 F' R U R U' R' F",
+        "r' D r U2 r' D r U2 r' D r U2 r' D r U2 r' D r",
+        "z U R' D R2 U' R D' U R' D R2 U' R D' z'"
       ]
     },
     "Nb": {
@@ -559,7 +697,9 @@
       "algorithms": [
         "R' U R U' R' F' U' F R U R' F R' F' R U' R",
         "r' D' F r U' r' F' D r2 U r' U' r' F r F'",
-        "R' U L' U2 R U' L R' U L' U2 R U' L"
+        "R' U L' U2 R U' L R' U L' U2 R U' L",
+        "R' U R U' R' F' U' F R U R' U' R U' f R f'",
+        "L' U' L U' L' U' L F L' U' L U L F' L2 U L U2 L' U L"
       ]
     },
     "Ra": {
@@ -567,7 +707,9 @@
       "algorithms": [
         "y R U' R' U' R U R D R' U' R D' R' U2 R'",
         "y R U R' F' R U2 R' U2 R' F R U R U2 R'",
-        "L U2 L' U2 L F' L' U' L U L F L2"
+        "L U2 L' U2 L F' L' U' L U L F L2",
+        "y R U' R' U' R U R' U R' D' R U' R' D R2 U R'",
+        "y2 R U' R2 D' R U R' D R U' R U' R' U R U R'"
       ]
     },
     "Rb": {
@@ -575,7 +717,9 @@
       "algorithms": [
         "R' U2 R U2 R' F R U R' U' R' F' R2",
         "y R2 F R U R U' R' F' R U2 R' U2 R",
-        "R' U2 R' D' R U' R' D R U R U' R' U' R"
+        "R' U2 R' D' R U' R' D R U R U' R' U' R",
+        "y R' U R U R' U' R' D' R U R' D R U2 R",
+        "y' L' U' L F L' U2 L U2 L F' L' U' L' U2 L"
       ]
     },
     "T": {
@@ -583,7 +727,9 @@
       "algorithms": [
         "R U R' U' R' F R2 U' R' U' R U R' F'",
         "l b d' L' U' F U2 L' U' L' U L U' f' S M r u E U' R'",
-        "R U R' U' R' F R2 U' R' U F' L' U L"
+        "R U R' U' R' F R2 U' R' U F' L' U L",
+        "R2 u R2 u' R2 F2 u' F2 u F2",
+        "R2 u' R2 u R2 y R2 u R2 u' R2"
       ]
     },
     "Ua": {
@@ -591,7 +737,9 @@
       "algorithms": [
         "y2 M2 U M U2 M' U M2",
         "R U R' U R' U' R2 U' R' U R' U R",
-        "y R2 U' S' U2 S U' R2"
+        "y R2 U' S' U2 S U' R2",
+        "y2 R U' R U R U R U' R' U' R2",
+        "M2 U M' U2 M U M2"
       ]
     },
     "Ub": {
@@ -599,7 +747,9 @@
       "algorithms": [
         "y2 M2 U' M U2 M' U' M2",
         "R' U R' U' R' U' R' U R U R2",
-        "R2 U R U R' U' R' U' R' U R'"
+        "R2 U R U R' U' R' U' R' U R'",
+        "y2 R2 U R U R' U' R' U' R' U R'",
+        "y R2 U' S R2 S' R2 U R2"
       ]
     },
     "V": {
@@ -607,7 +757,9 @@
       "algorithms": [
         "R' U R' U' R D' R' D R' U D' R2 U' R2 D R2",
         "R' U R U' R' f' U' R U2 R' U' R U' R' f R",
-        "R' U R' U' y R' F' R2 U' R' U R' F R F"
+        "R' U R' U' y R' F' R2 U' R' U R' F R F",
+        "y R U' R U R' D R D' R U' D R2 U R2 D' R2",
+        "R2 D' R2 U R2 D U' R D' R D R' U R U' R"
       ]
     },
     "Y": {
@@ -615,7 +767,9 @@
       "algorithms": [
         "F R U' R' U' R U R' F' R U R' U' R' F R F'",
         "F R' F R2 U' R' U' R U R' F' R U R' U' F'",
-        "R2 U' R2 U' R2 U F U F' R2 F U' F'"
+        "R2 U' R2 U' R2 U F U F' R2 F U' F'",
+        "F R' F' R U R U' R2 U' R U R f' U' f",
+        "R2 U' R2 U' R2 U R2 D' R2 U R2 U' R2 D R2"
       ]
     },
     "Z": {
@@ -623,7 +777,9 @@
       "algorithms": [
         "M' U' M2 U' M2 U' M' U2 M2",
         "M2 U M2 U M' U2 M2 U2 M'",
-        "y M' U M2 U M2 U M' U2 M2"
+        "y M' U M2 U M2 U M' U2 M2",
+        "y M2 U' M2 U' M' U2 M2 U2 M'",
+        "y M2 U2 M U M2 U M2 U M"
       ]
     }
   }
