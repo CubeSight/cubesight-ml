@@ -1,0 +1,2612 @@
+{
+  "config": {
+    "algorithms_file": "data\\algorithms\\oll_pll.json",
+    "beam_width": 16384,
+    "max_steps": 30,
+    "batch_size": 16384,
+    "device": "cuda",
+    "fixed_target_color": 3,
+    "strip_edge_moves": [
+      "U",
+      "U'",
+      "U2",
+      "x",
+      "x'",
+      "x2",
+      "y",
+      "y'",
+      "y2",
+      "z",
+      "z'",
+      "z2"
+    ]
+  },
+  "summary": {
+    "OLL": {
+      "penalties": {
+        "checkpoint": "runs\\davi\\oll\\20261110_155947_penalties\\final_model.pt",
+        "total_cases": 57,
+        "solved": 57,
+        "solve_rate": 1.0,
+        "in_top5": 22,
+        "in_top1": 15,
+        "top5_rate": 0.38596491228070173,
+        "top5_rate_of_solved": 0.38596491228070173,
+        "rank_counts": {
+          "1": 15,
+          "2": 4,
+          "3": 1,
+          "4": 0,
+          "5": 2
+        },
+        "mean_etm_length": 9.842,
+        "mean_stm_length": 9.825,
+        "mean_cost": 12.401
+      },
+      "no_penalties": {
+        "checkpoint": "runs\\davi\\oll\\20261217_094448_no_penalties\\final_model.pt",
+        "total_cases": 57,
+        "solved": 51,
+        "solve_rate": 0.8947368421052632,
+        "in_top5": 0,
+        "in_top1": 0,
+        "top5_rate": 0.0,
+        "top5_rate_of_solved": 0.0,
+        "rank_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "mean_etm_length": 9.314,
+        "mean_stm_length": 9.314,
+        "mean_cost": 9.314
+      }
+    },
+    "PLL": {
+      "penalties": {
+        "checkpoint": "runs\\davi\\pll\\20261110_155947_penalties\\final_model.pt",
+        "total_cases": 21,
+        "solved": 15,
+        "solve_rate": 0.7142857142857143,
+        "in_top5": 1,
+        "in_top1": 0,
+        "top5_rate": 0.047619047619047616,
+        "top5_rate_of_solved": 0.06666666666666667,
+        "rank_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "mean_etm_length": 17.667,
+        "mean_stm_length": 17.667,
+        "mean_cost": 19.014
+      },
+      "no_penalties": {
+        "checkpoint": "runs\\davi\\pll\\20261217_094448_no_penalties\\final_model.pt",
+        "total_cases": 21,
+        "solved": 7,
+        "solve_rate": 0.3333333333333333,
+        "in_top5": 1,
+        "in_top1": 0,
+        "top5_rate": 0.047619047619047616,
+        "top5_rate_of_solved": 0.14285714285714285,
+        "rank_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        },
+        "mean_etm_length": 8.143,
+        "mean_stm_length": 8.143,
+        "mean_cost": 8.143
+      }
+    }
+  },
+  "cases": {
+    "OLL": {
+      "OLL 1": {
+        "setup": "F R' F' R U2 F R' F' R2 U2 R'",
+        "reference_top5": [
+          "R U2 R2 F R F' U2 R' F R F'",
+          "y R U' R2 D' r U' r' D R2 U R'",
+          "f R U R' U' R f' U' r' U' R U M'",
+          "L' U2 L2 F' L' F U2 L F' L' F",
+          "R' U' F R' F' R2 U R f' U' f"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U2 R2 F R F' U2 R' F R F'",
+          "solution_stripped": "R U2 R2 F R F' U2 R' F R F'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R U2 R2 F R F' U2 R' F R F'",
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 14.76
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "M d b U2 L' d2 R' d2 r f2 U'",
+          "solution_stripped": "M d b U2 L' d2 R' d2 r f2",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 2": {
+        "setup": "f U R U' R' f' F U R U' R' F'",
+        "reference_top5": [
+          "y' R U' R2 D' r U r' D R2 U R'",
+          "F R U R' U' S R U R' U' f'",
+          "y r U r' U2 R U2 R' U2 r U' r'",
+          "F R U R' U' F' f R U R' U' f'",
+          "y2 f U R U' R' S' U R U' R' F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U2 L F' L' U2 L F L' U2 R",
+          "solution_stripped": "R' U2 L F' L' U2 L F L' U2 R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 14.97
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "F R U l' f' M d L d' B' l'",
+          "solution_stripped": "F R U l' f' M d L d' B' l'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 3": {
+        "setup": "F U R U' R' F' U f U R U' R' f' y",
+        "reference_top5": [
+          "y' f R U R' U' f' U' F R U R' U' F'",
+          "y R' F2 R2 U2 R' F R U2 R2 F2 R",
+          "r' R2 U R' U r U2 r' U M'",
+          "M R U R' U r U2 r' U M'",
+          "f U R U' R' S' R' F' R U R U' R'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F U2 F R' F' R U R U R' U F'",
+          "solution_stripped": "F U2 F R' F' R U R U R' U F'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 14.83
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "f' U2 F d L' F2 M' B M b2 r' l2",
+          "solution_stripped": "f' U2 F d L' F2 M' B M b2 r' l2",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 12.0
+        }
+      },
+      "OLL 4": {
+        "setup": "F U R U' R' F' U' f U R U' R' f' y",
+        "reference_top5": [
+          "y' R' F2 R2 U2 R' F' R U2 R2 F2 R",
+          "y' f R U R' U' f' U F R U R' U' F'",
+          "R' F R F' U' S R' U' R U R S'",
+          "y F U R U' R' F' U' F R U R' U' F'",
+          "l L2 U' L U' l' U2 l U' M'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "L F U' R U' R' U R U2 R' F' L'",
+          "solution_stripped": "L F U' R U' R' U R U2 R' F' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 14.43
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B L2 b' d' l d2 M' U' M U2 r2 R",
+          "solution_stripped": "B L2 b' d' l d2 M' U' M U2 r2 R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 12.0
+        }
+      },
+      "OLL 5": {
+        "setup": "r' U' R U' R' U2 r",
+        "reference_top5": [
+          "r' U2 R U R' U r",
+          "y2 l' U2 L U L' U l",
+          "y2 R' F2 r U r' F R",
+          "y2 R' F2 L F L' F R",
+          "y B' R2 F R F' R B"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "r' U2 R U R' U L",
+          "solution_stripped": "r' U2 R U R' U L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 9.2
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "L' f2 L f d' R D",
+          "solution_stripped": "L' f2 L f d' R D",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "OLL 6": {
+        "setup": "r U R' U R U2 r'",
+        "reference_top5": [
+          "r U2 R' U' R U' r'",
+          "F U' R2 D R' U' R D' R2 U F'",
+          "y2 l U2 L' U' L U' l'",
+          "L F2 l' U' l F' L'",
+          "y' F R2 B' R' B R' F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "r U2 R' U' R U' L'",
+          "solution_stripped": "r U2 R' U' R U' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 9.42
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "r U2 l' f' d L' D'",
+          "solution_stripped": "r U2 l' f' d L' D'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "OLL 7": {
+        "setup": "r U2 R' U' R U' r'",
+        "reference_top5": [
+          "r U R' U R U2 r'",
+          "S' R U R' U R U2 R' U S",
+          "L' U2 L U2 L F' L' F",
+          "y2 f R U R' U' f' y2 F R' F' r U R U' r'",
+          "y2 l U L' U L U2 l'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "L F l' U R U2 L'",
+          "solution_stripped": "L F l' U R U2 L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 12.04
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "L b d' L U L2 D'",
+          "solution_stripped": "L b d' L U L2 D'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "OLL 8": {
+        "setup": "r' U2 R U R' U r y2",
+        "reference_top5": [
+          "y2 r' U' R U' R' U2 r",
+          "l' U' L U' L' U2 l",
+          "R U2 R' U2 R' F R F'",
+          "R' F' r U' r' F2 R",
+          "S L' U' L U' L' U2 L U' S'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' F' r U' L' U2 R",
+          "solution_stripped": "R' F' r U' L' U2 R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 10.1
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "R' b' d R' U' R2 D",
+          "solution_stripped": "R' b' d R' U' R2 D",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "OLL 9": {
+        "setup": "F U R U' R2 F' R U R U' R' y'",
+        "reference_top5": [
+          "y R U R' U' R' F R2 U R' U' F'",
+          "R U2 R' U' S' R U' R' S",
+          "y' L' U' L U' L F' L' F L' U2 L",
+          "y2 F' U' F r U' r' U r U r'",
+          "M R U2 R' U' R U' R' U' M'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U2 R' F' U L' U' L U' F U R",
+          "solution_stripped": "R' F' U L' U' L U' F U R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 13.43
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B' l U l' M' F R f' U' S M",
+          "solution_stripped": "B' l U l' M' F R f' U' S M",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 10": {
+        "setup": "R U2 R' F R' F' R U' R U' R'",
+        "reference_top5": [
+          "R U R' U R' F R F' R U2 R'",
+          "y F U F' R' F R U' R' F' R",
+          "y2 L' U' L U L F' L2 U' L U F",
+          "y M' R' U2 R U R' U R U M",
+          "y R' U2 R U S' R' U R S"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F R d' R U R' U F' U' L'",
+          "solution_stripped": "F R d' R U R' U F' U' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 14.66
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "l d' b' l M U' l' b d M' S'",
+          "solution_stripped": "l d' b' l M U' l' b d M' S'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 11": {
+        "setup": "M U' R U2 R' U' R U' R2 r",
+        "reference_top5": [
+          "r' R2 U R' U R U2 R' U M'",
+          "y2 r U R' U R' F R F' R U2 r'",
+          "M R U R' U R U2 R' U M'",
+          "S R U R' U R U2 R' U2 S'",
+          "y2 S' U2 R U R' U R U2 R' S"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' F' U' F U R U' R' F' U' F U R",
+          "solution_stripped": "R' F' U' F U R U' R' F' U' F U R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 13,
+          "stm_length": 13,
+          "cost": 15.48
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "f' U2 F' f2 d R' d' S2 U2 f",
+          "solution_stripped": "f' U2 F' f2 d R' d' S2 U2 f",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 12": {
+        "setup": "F U R U' R' F' U' F U R U' R' F'",
+        "reference_top5": [
+          "y' M' R' U' R U' R' U2 R U' M",
+          "F R U R' U' F' U F R U R' U' F'",
+          "y' S R' U' R U' R' U2 R U2 S'",
+          "y M L' U' L U' L' U2 L U' M'",
+          "y l L2 U' L U' L' U2 L U' M'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F R U R' U' F' U F R U R' U' F'",
+          "solution_stripped": "F R U R' U' F' U F R U R' U' F'",
+          "in_top5": true,
+          "top5_rank": 2,
+          "matched_reference": "F R U R' U' F' U F R U R' U' F'",
+          "etm_length": 13,
+          "stm_length": 13,
+          "cost": 15.48
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "r U2 R r2 d' F U S2 d2 b'",
+          "solution_stripped": "r U2 R r2 d' F U S2 d2 b'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 13": {
+        "setup": "F' U' F r U' r' U r U r'",
+        "reference_top5": [
+          "F U R U2 R' U' R U R' F'",
+          "F U R U' R2 F' R U R U' R'",
+          "r U' r' U' r U r' F' U F",
+          "y2 f R U R2 U' R' U R U' f'",
+          "r U' r' U' r U r' y L' U L"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F U R U2 R' U' R U R' F'",
+          "solution_stripped": "F U R U2 R' U' R U R' F'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "F U R U2 R' U' R U R' F'",
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 11.59
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "R U' L' D B' d' l S' M'",
+          "solution_stripped": "R U' L' D B' d' l S' M'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 9.0
+        }
+      },
+      "OLL 14": {
+        "setup": "F U F' R' F R U' R' F' R",
+        "reference_top5": [
+          "R' F R U R' F' R F U' F'",
+          "r U R' U' r' F R2 U R' U' F'",
+          "l' U l U l' U' l F U' F'",
+          "S R U R' U' R' F R2 U R' U' f'",
+          "R' F R U R' F' R y L U' L'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F' U' L' U2 L U' F R U' R'",
+          "solution_stripped": "F' U' L' U2 L U' F R U' R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 12.43
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "L' d B D' L U r' S M'",
+          "solution_stripped": "L' d B D' L U r' S M'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 9.0
+        }
+      },
+      "OLL 15": {
+        "setup": "r' U' r U' R' U R r' U r",
+        "reference_top5": [
+          "r' U' r R' U' R U r' U r",
+          "y2 l' U' l L' U' L U l' U l",
+          "r' U' M' U' R U r' U r",
+          "y2 R' F' R L' U' L U R' F R",
+          "y2 R' F' R r' F' r U R' F R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U2 R' F' L' R U' L U R' F R",
+          "solution_stripped": "R' F' L' R U' L U R' F R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 13.43
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B U L U2 L' b' R' U R U' S'",
+          "solution_stripped": "B U L U2 L' b' R' U R U' S'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 16": {
+        "setup": "r U r' U R U' R' r U' r'",
+        "reference_top5": [
+          "r U r' R U R' U' r U' r'",
+          "r U M U R' U' r U' r'",
+          "y2 R' F R U R' U' F' R U' R' U2 R",
+          "y2 l U l' L U L' U' l U' l'",
+          "R U' R' S R U' R' U S' U2 R U' R'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "L F R L' U R' U' L F' L'",
+          "solution_stripped": "L F R L' U R' U' L F' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 12.92
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "b' U' b l u' R' b d B L'",
+          "solution_stripped": "b' U' b l u' R' b d B L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 17": {
+        "setup": "F R' F' R U2 F R' F' R U' R U' R'",
+        "reference_top5": [
+          "R U R' U R' F R F' U2 R' F R F'",
+          "y2 F R' F' R U S' R U' R' S",
+          "y2 F R' F' R2 r' U R U' R' U' M'",
+          "y' F' r U r' U' S r' F r S'",
+          "y' f R U R' U' f' U R U R' U' R' F R F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F' U' L' U L U' F U F R' F' R",
+          "solution_stripped": "F' U' L' U L U' F U F R' F' R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 15.32
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "OLL 18": {
+        "setup": "r' U2 R U R' U r2 U2 R' U' R U' r'",
+        "reference_top5": [
+          "y R U2 R2 F R F' U2 M' U R U' r'",
+          "r U R' U R U2 r2 U' R U' R' U2 r",
+          "y F S' R U' R' S R U2 R' U' F'",
+          "R D r' U' r D' R' U' R2 F R F' R",
+          "y' r' U' R U M' U' R2 F R F' U R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "L F R U2 R' U2 R U2 R' F' L'",
+          "solution_stripped": "L F R U2 R' U2 R U2 R' F' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 14.13
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "S' d l' M' B' U' B d B r E' r2 E'",
+          "solution_stripped": "S' d l' M' B' U' B d B r E' r2 E'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 13,
+          "stm_length": 13,
+          "cost": 13.0
+        }
+      },
+      "OLL 19": {
+        "setup": "F R' F' R M U R U' R' U' M'",
+        "reference_top5": [
+          "y S' R U R' S U' R' F R F'",
+          "M U R U R' U' M' R' F R F'",
+          "R' U2 F R U R' U' F2 U2 F R",
+          "r' R U R U R' U' r R2 F R F'",
+          "r' R U R U R' U' M' R' F R F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U2 F R U R' U' F' F' U2 F R",
+          "solution_stripped": "R' U2 F R U R' U' F' F' U2 F R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 15.18
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "OLL 20": {
+        "setup": "r U R' U' M2 U R U' R' U' M'",
+        "reference_top5": [
+          "r U R' U' M2 U R U' R' U' M'",
+          "M' U2 M U2 M' U M U2 M' U2 M",
+          "S' R U R' S U' M' U R U' r'",
+          "S R' U' R U R U R U' R' S'",
+          "M U R U R' U' M2 U R U' r'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "L R' U' F' U F U F U F' U' L' R",
+          "solution_stripped": "L R' U' F' U F U F U F' U' L' R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 13,
+          "stm_length": 13,
+          "cost": 16.32
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "S2 R2 S l2 u b2 M' F2 M2",
+          "solution_stripped": "S2 R2 S l2 u b2 M' F2 M2",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 9.0
+        }
+      },
+      "OLL 21": {
+        "setup": "R U R' U R U' R' U R U2 R' y'",
+        "reference_top5": [
+          "R U R' U R U' R' U R U2 R'",
+          "y R U2 R' U' R U R' U' R U' R'",
+          "y F R U R' U' R U R' U' R U R' U' F'",
+          "R' U' R U' R' U R U' R' U2 R",
+          "y F U R U' R' U R U' R' U R U' R' F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U R' U R U' R' U R U2 R'",
+          "solution_stripped": "R U R' U R U' R' U R U2 R'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R U R' U R U' R' U R U2 R'",
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.35
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "F' M2 F' M U2 M F M' U2 F2 M",
+          "solution_stripped": "F' M2 F' M U2 M F M' U2 F2 M",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 22": {
+        "setup": "R' U2 R2 U R2 U R2 U2 R'",
+        "reference_top5": [
+          "R U2 R2 U' R2 U' R2 U2 R",
+          "f R U R' U' S' R U R' U' F'",
+          "R' U2 R2 U R2 U R2 U2 R'",
+          "f R U R' U' f' F R U R' U' F'",
+          "y2 r' F2 r2 B r2 F r2 B2 r'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U2 R2 U' R2 U' R2 U2 R",
+          "solution_stripped": "R U2 R2 U' R2 U' R2 U2 R",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R U2 R2 U' R2 U' R2 U2 R",
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 11.44
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "l' d2 B L2 b' d2 b' M U2 L",
+          "solution_stripped": "l' d2 B L2 b' d2 b' M U2 L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 23": {
+        "setup": "R U2 R D R' U2 R D' R2",
+        "reference_top5": [
+          "R2 D R' U2 R D' R' U2 R'",
+          "y2 R2 D' R U2 R' D R U2 R",
+          "R U R' U R U2 R2 U' R U' R' U2 R",
+          "y R U R' U' R U' R' U2 R U' R' U2 R U R'",
+          "y' R U2 R' U' R U' R' L' U2 L U L' U L"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R2 D R' U2 R D' R' U2 R'",
+          "solution_stripped": "R2 D R' U2 R D' R' U2 R'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R2 D R' U2 R D' R' U2 R'",
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 12.05
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "b' d2 L' U2 l d2 M b' M' b2 M'",
+          "solution_stripped": "b' d2 L' U2 l d2 M b' M' b2 M'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 24": {
+        "setup": "F R' F' r U R U' r'",
+        "reference_top5": [
+          "r U R' U' r' F R F'",
+          "y2 R' F' r U R U' r' F",
+          "y R U R D R' U' R D' R2",
+          "y' x' R U R' D R U' R' D' x",
+          "y' R' U' R' D' R U R' D R2"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "L F R' F' L' F R F'",
+          "solution_stripped": "L F R' F' L' F R F'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 11.32
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B' d l' B' L l U2 R' d' F",
+          "solution_stripped": "B' d l' B' L l U2 R' d' F",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 25": {
+        "setup": "R' F' r U R U' r' F y'",
+        "reference_top5": [
+          "R U2 R D R' U2 R D' R2",
+          "y F' r U R' U' r' F R",
+          "F R' F' r U R U' r'",
+          "x R' U R D' R' U' R D x'",
+          "R' F R B' R' F' R B"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F R' F' r U R U' L'",
+          "solution_stripped": "F R' F' r U R U' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 11.31
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "f d l b' U' F u' R'",
+          "solution_stripped": "f d l b' U' F u' R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      },
+      "OLL 26": {
+        "setup": "R U R' U R U2 R' y'",
+        "reference_top5": [
+          "y R U2 R' U' R U' R'",
+          "R' U' R U' R' U2 R",
+          "y2 L' U' L U' L' U2 L",
+          "y2 L' U R U' L U R'",
+          "R' U L U' R U L'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U' R U' R' U2 R",
+          "solution_stripped": "R' U' R U' R' U2 R",
+          "in_top5": true,
+          "top5_rank": 2,
+          "matched_reference": "R' U' R U' R' U2 R",
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.35
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B U2 f' L' B r' d'",
+          "solution_stripped": "B U2 f' L' B r' d'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "OLL 27": {
+        "setup": "R U2 R' U' R U' R'",
+        "reference_top5": [
+          "R U R' U R U2 R'",
+          "y' R' U2 R U R' U R",
+          "y L' U2 L U L' U L",
+          "y2 L U L' U L U2 L'",
+          "R U' L' U R' U' L"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U R' U R U2 R'",
+          "solution_stripped": "R U R' U R U2 R'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R U R' U R U2 R'",
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.35
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "l b d' L U L2 d'",
+          "solution_stripped": "l b d' L U L2 d'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "OLL 28": {
+        "setup": "R U R' U' M' U R U' r'",
+        "reference_top5": [
+          "r U R' U' M U R U' R'",
+          "r U R' U' r' R U R U' R'",
+          "R' F R S R' F' R S'",
+          "y2 M' U M U2 M' U M",
+          "M U M' U2 M U M'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F R' F' R L' U R U' M'",
+          "solution_stripped": "F R' F' R L' U R U' M'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 13.91
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "S U' S' U2 S U' S'",
+          "solution_stripped": "S U' S' U2 S U' S'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "OLL 29": {
+        "setup": "M F R' F' R U R U' R' U' M'",
+        "reference_top5": [
+          "r2 D' r U r' D r2 U' r' U' r",
+          "y R U R' U' R U' R' F' U' F R U R'",
+          "y S' R U R' U' R' F R F' U S",
+          "M U R U R' U' R' F R F' M'",
+          "y l D l' U l D' l2 U l U' l' U' l"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U2 F R' U' R2 U' R2 U2 R U' F'",
+          "solution_stripped": "F R' U' R2 U' R2 U2 R U' F'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 14.1
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "b U f' L' f b2 l d f' M",
+          "solution_stripped": "b U f' L' f b2 l d f' M",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 30": {
+        "setup": "F U R U2 R' U R U2 R' U' F' y2",
+        "reference_top5": [
+          "y2 F U R U2 R' U' R U2 R' U' F'",
+          "y' r' D' r U' r' D r2 U' r' U r U r'",
+          "y2 F R' F R2 U' R' U' R U R' F2",
+          "y S' R' U' R f R' U R U' F'",
+          "y' R U R' U' R' F R2 U' R' U' R U R' U R U' R' F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R2 U R' F' U L' U2 L U F R'",
+          "solution_stripped": "R2 U R' F' U L' U2 L U F R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 14.01
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "l U L' d' S2 r' U' R U M' S'",
+          "solution_stripped": "l U L' d' S2 r' U' R U M' S'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 31": {
+        "setup": "R' F R U R' U' F' U R",
+        "reference_top5": [
+          "R' U' F U R U' R' F' R",
+          "y S R U R' U' f' U' F",
+          "y2 S' L' U' L U L F' L' f",
+          "y' F R' F' R U R U R' U' R U' R'",
+          "y2 S' r' F' r U r U' r' f"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U' F U R U' R' F' R",
+          "solution_stripped": "R' U' F U R U' R' F' R",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R' U' F U R U' R' F' R",
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 10.24
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "M' B d L' d' L' f' U",
+          "solution_stripped": "M' B d L' d' L' f'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      },
+      "OLL 32": {
+        "setup": "f R' F' R U R U' R' S'",
+        "reference_top5": [
+          "S R U R' U' R' F R f'",
+          "y2 L U F' U' L' U L F L'",
+          "R U B' U' R' U R B R'",
+          "y' R' F R F' U' r U' r' U r U r'",
+          "y2 x' R U' R' D R U R U' R' U R' D' x"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U2 R' U' F' U F R U' R'",
+          "solution_stripped": "R U2 R' U' F' U F R U' R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 11.59
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "M F' d' L U f d R'",
+          "solution_stripped": "M F' d' L U f d R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      },
+      "OLL 33": {
+        "setup": "F R' F' R U R U' R'",
+        "reference_top5": [
+          "R U R' U' R' F R F'",
+          "y2 L' U' L U L F' L' F",
+          "y2 r' F' r U r U' r' F",
+          "R U R' F' U' F R U' R'",
+          "y r U r D r' U' r D' r2"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U R' U' R' F R F'",
+          "solution_stripped": "R U R' U' R' F R F'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R U R' U' R' F R F'",
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 9.24
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "R U R' d' F' r U L'",
+          "solution_stripped": "R U R' d' F' r U L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      },
+      "OLL 34": {
+        "setup": "F U R' U' R' F' R U R2 U' R' y2",
+        "reference_top5": [
+          "y f R f' U' r' U' R U M'",
+          "y2 R U R2 U' R' F R U R U' F'",
+          "F R U R' U' R' F' r U R U' r'",
+          "y2 R U R' U' B' R' F R F' B",
+          "y2 R U R' U' y' r' U' R U M'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U' R U F R y R' F' L' R",
+          "solution_stripped": "R' U' R U F R y R' F' L' R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 10,
+          "cost": 14.01
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "l' f' d r2 E L' F L b' M'",
+          "solution_stripped": "l' f' d r2 E L' F L b' M'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 35": {
+        "setup": "R U2 R' F R' F' R2 U2 R'",
+        "reference_top5": [
+          "R U2 R2 F R F' R U2 R'",
+          "f R U R' U' f' R U R' U R U2 R'",
+          "R U2 R' d' R' F R U' R' F' R",
+          "y L' U2 L2 F' L' F L' U2 L",
+          "y' R' U' F R' F' R2 U' R' U2 R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U2 R2 F R F' R U2 R'",
+          "solution_stripped": "R U2 R2 F R F' R U2 R'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R U2 R2 F R F' R U2 R'",
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 11.52
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "b' l2 f2 u' L' u B' L2 f",
+          "solution_stripped": "b' l2 f2 u' L' u B' L2 f",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 9.0
+        }
+      },
+      "OLL 36": {
+        "setup": "F' L F L' U' L' U' L U L' U L y2",
+        "reference_top5": [
+          "y R U R2 F' U' F U R2 U2 R'",
+          "y2 L' U' L U' L' U L U L F' L' F",
+          "y2 R U R' F' R U R' U' R' F R U' R' F R F'",
+          "R U R' U' F' U2 F U R U R'",
+          "y2 R' F' U' F2 U R U' R' F' R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U R' U2 F' U' F U' R U' R'",
+          "solution_stripped": "R U R' U2 F' U' F U' R U' R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 12.59
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "OLL 37": {
+        "setup": "F R U' R' U R U R' F'",
+        "reference_top5": [
+          "F R' F' R U R U' R'",
+          "F R U' R' U' R U R' F'",
+          "y F' r U r' U' r' F r",
+          "R F R2 F' R U R2 U' R2",
+          "y F' L' U L U L' U' L F"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F R' F' R U R U' R'",
+          "solution_stripped": "F R' F' R U R U' R'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "F R' F' R U R U' R'",
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 9.24
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "b U' F' U r f d' R'",
+          "solution_stripped": "b U' F' U r f d' R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      },
+      "OLL 38": {
+        "setup": "F R' F' R U R U R' U' R U' R'",
+        "reference_top5": [
+          "R U R' U R U' R' U' R' F R F'",
+          "y F R U' R' S U' R U R' f'",
+          "r U R' U' r' F R U R U' R' F'",
+          "y2 L U L' U L U' L' U' L' B L B'",
+          "y2 R U R' U R U2 R' U F R U R' U' F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U2 L' F' L U2 L' F R L",
+          "solution_stripped": "R' U2 L' F' L U2 L' F R L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 13.62
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "OLL 39": {
+        "setup": "L U F' U' L' U L F L' y'",
+        "reference_top5": [
+          "y' f' r U r' U' r' F r S",
+          "y' R U R' F' U' F U R U2 R'",
+          "y L F' L' U' L U F U' L'",
+          "y' f' L F L' U' L' U L S",
+          "F R' F' U' F U R U' F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F R' F' U' F U R U' F'",
+          "solution_stripped": "F R' F' U' F U R U' F'",
+          "in_top5": true,
+          "top5_rank": 5,
+          "matched_reference": "F R' F' U' F U R U' F'",
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 11.48
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "b L' f' r' f' u l E",
+          "solution_stripped": "b L' f' r' f' u l E",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      },
+      "OLL 40": {
+        "setup": "R' U' F U R U' R' F' R y'",
+        "reference_top5": [
+          "y R' F R U R' U' F' U R",
+          "y' f R' F' R U R U' R' S'",
+          "R r D r' U r D' r' U' R'",
+          "y' L' U' L F U F' U' L' U2 L",
+          "y R U R' F' U' F R U R' U' R U' R'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U R' F R U R' U' F' U R",
+          "solution_stripped": "R' F R U R' U' F' U R",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "y R' F R U R' U' F' U R",
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 11.24
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B' d R f l U' l' E",
+          "solution_stripped": "B' d R f l U' l' E",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      },
+      "OLL 41": {
+        "setup": "F U R U' R' F' R U2 R' U' R U' R' y2",
+        "reference_top5": [
+          "y2 R U R' U R U2 R' F R U R' U' F'",
+          "y2 F U R2 D R' U' R D' R2 F'",
+          "y' S U' R' F' U' F U R S'",
+          "M U' F' L' U' L U F M'",
+          "y2 R' F' U' F R S' R' U R S"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U F U' F' U2 F U R U' R' U' F'",
+          "solution_stripped": "F U' F' U2 F U R U' R' U' F'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 14.83
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B d2 R d2 l' U2 M B' M' d2 M'",
+          "solution_stripped": "B d2 R d2 l' U2 M B' M' d2 M'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 42": {
+        "setup": "F U R U' R' F' R' U2 R U R' U R",
+        "reference_top5": [
+          "R' U' R U' R' U2 R F R U R' U' F'",
+          "y F S' R U R' U' F' U S",
+          "y R' F R F' R' F R F' R U R' U' R U R'",
+          "y R' U' F2 u' R U R' D R2 B",
+          "y F R' F' R U2 R' U' R2 U' R2 U2 R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U2 R' U R U2 R' U' F' U F U R",
+          "solution_stripped": "R' U R U2 R' U' F' U F U R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 13.94
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "f' L2 d F2 U2 F2 U' M F2 M2 R",
+          "solution_stripped": "f' L2 d F2 U2 F2 U' M F2 M2 R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 43": {
+        "setup": "f' U' L' U L f",
+        "reference_top5": [
+          "y R' U' F' U F R",
+          "y2 F' U' L' U L F",
+          "f' L' U' L U f",
+          "B' U' R' U R B",
+          "y' r' F' U' F U r"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U R' U' F' U F R",
+          "solution_stripped": "R' U' F' U F R",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "y R' U' F' U F R",
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 8.24
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "f' L' d' B U R",
+          "solution_stripped": "f' L' d' B U R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 6,
+          "stm_length": 6,
+          "cost": 6.0
+        }
+      },
+      "OLL 44": {
+        "setup": "f U R U' R' f'",
+        "reference_top5": [
+          "f R U R' U' f'",
+          "y2 F U R U' R' F'",
+          "y R U B U' B' R'",
+          "y' L U F U' F' L'",
+          "y2 x U' L U2 R' U' M U' L' U L U2 R U2 R'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U2 F U R U' R' F'",
+          "solution_stripped": "F U R U' R' F'",
+          "in_top5": true,
+          "top5_rank": 2,
+          "matched_reference": "y2 F U R U' R' F'",
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 8.59
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B U L d' B' l'",
+          "solution_stripped": "B U L d' B' l'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 6,
+          "stm_length": 6,
+          "cost": 6.0
+        }
+      },
+      "OLL 45": {
+        "setup": "F U R U' R' F'",
+        "reference_top5": [
+          "F R U R' U' F'",
+          "y R' F' U' F U R",
+          "y2 f U R U' R' f'",
+          "y2 F' L' U' L U F",
+          "f' U' L' U L f"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F R U R' U' F'",
+          "solution_stripped": "F R U R' U' F'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "F R U R' U' F'",
+          "etm_length": 6,
+          "stm_length": 6,
+          "cost": 7.24
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "b U L d' B' L'",
+          "solution_stripped": "b U L d' B' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 6,
+          "stm_length": 6,
+          "cost": 6.0
+        }
+      },
+      "OLL 46": {
+        "setup": "R' U' F R' F' R U R",
+        "reference_top5": [
+          "R' U' R' F R F' U R",
+          "R' F' U' F R U' R' U2 R",
+          "y F R U R' U' F' U' R U R' U R U2 R'",
+          "l' U2 L2 F' L' F U L' U l",
+          "y2 r' U' F R' F' R U r"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U' R' F R F' U R",
+          "solution_stripped": "R' U' R' F R F' U R",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "R' U' R' F R F' U R",
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 9.24
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "l' d' R f' U' B r U",
+          "solution_stripped": "l' d' R f' U' B r",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      },
+      "OLL 47": {
+        "setup": "F' U' L' U L U' L' U L F",
+        "reference_top5": [
+          "y' F R' F' R U2 R U' R' U R U2 R'",
+          "F' L' U' L U L' U' L U F",
+          "R' U' R' F R F' R' F R F' U R",
+          "y' R' F' U' F U F' U' F U R",
+          "y2 f' U' L' U L U' L' U L f"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F' L' U' L U L' U' L U F",
+          "solution_stripped": "F' L' U' L U L' U' L U F",
+          "in_top5": true,
+          "top5_rank": 2,
+          "matched_reference": "F' L' U' L U L' U' L U F",
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 12.92
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "F' L' d' B d L' d' B U r",
+          "solution_stripped": "F' L' d' B d L' d' B U r",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 48": {
+        "setup": "F U R U' R' U R U' R' F'",
+        "reference_top5": [
+          "F R U R' U' R U R' U' F'",
+          "y2 f U R U' R' U R U' R' f'",
+          "F l F l' U' l F l' U' F'",
+          "R U2 R' U' R U R' U2 R' F R F'",
+          "L U L F' L' F L F' L' F U' L'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F R U R' U' R U R' U' F'",
+          "solution_stripped": "F R U R' U' R U R' U' F'",
+          "in_top5": true,
+          "top5_rank": 1,
+          "matched_reference": "F R U R' U' R U R' U' F'",
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 11.24
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "OLL 49": {
+        "setup": "r' U r2 U' r2 U' r2 U r' y2",
+        "reference_top5": [
+          "y2 r U' r2 U r2 U r2 U' r",
+          "l U' l2 U l2 U l2 U' l",
+          "R B' R2 F R2 B R2 F' R",
+          "y2 R' F R' F' R2 U2 B' R B R'",
+          "y F R' F2 R U2 R U2 R' F"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R F' U2 F U2 F R2 F' R",
+          "solution_stripped": "R F' U2 F U2 F R2 F' R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 12.76
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "R f' d2 b U2 b L2 F' u",
+          "solution_stripped": "R f' d2 b U2 b L2 F' u",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 9.0
+        }
+      },
+      "OLL 50": {
+        "setup": "r U' r2 U r2 U r2 U' r",
+        "reference_top5": [
+          "r' U r2 U' r2 U' r2 U r'",
+          "y2 R' F R2 B' R2 F' R2 B R'",
+          "y' R U2 R' U' R U' R' F R U R' U' F'",
+          "y2 l' U l2 U' l2 U' l2 U l'",
+          "R U R2 F R F' U F R' F' R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U2 R' F R2 F' U2 F' U2 F R'",
+          "solution_stripped": "R' F R2 F' U2 F' U2 F R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 14.11
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "L' f U2 B' R2 B' l2 F u'",
+          "solution_stripped": "L' f U2 B' R2 B' l2 F u'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 9.0
+        }
+      },
+      "OLL 51": {
+        "setup": "f U R U' R' U R U' R' f'",
+        "reference_top5": [
+          "y2 F U R U' R' U R U' R' F'",
+          "f R U R' U' R U R' U' f'",
+          "y' R' U' R' F R F' R U' R' U2 R",
+          "y r' F' U' F U F' U' F U r",
+          "y R' U2 R U R' F R' F' R U R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "F' U' L' U L U' L' U L F",
+          "solution_stripped": "F' U' L' U L U' L' U L F",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 12.92
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B U L d' B' d L d' B' l'",
+          "solution_stripped": "B U L d' B' d L d' B' l'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 52": {
+        "setup": "F R U R' d R' U' R U' R'",
+        "reference_top5": [
+          "y2 R' F' U' F U' R U R' U R",
+          "R U R' U R U' B U' B' R'",
+          "R U R' U R d' R U' R' F'",
+          "R U R' U R U' y R U' R' F'",
+          "R' U' R U' R' U F' U F R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U' R U' R' U F' U F R",
+          "solution_stripped": "R' U' R U' R' U F' U F R",
+          "in_top5": true,
+          "top5_rank": 5,
+          "matched_reference": "R' U' R U' R' U F' U F R",
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 11.24
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "R U f R' f R' B' l U' L'",
+          "solution_stripped": "R U f R' f R' B' l U' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "OLL 53": {
+        "setup": "r' U2 R U R' U' R U R' U r",
+        "reference_top5": [
+          "r' U' R U' R' U R U' R' U2 r",
+          "y r' U2 R U R' U' R U R' U r",
+          "y2 l' U' L U' L' U L U' L' U2 l",
+          "y' l' U2 L U L' U' L U L' U l",
+          "y2 R' F' r U' r' F r U' r' F2 R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U' R U' R2 L F R F' L' U2 R",
+          "solution_stripped": "R' U' R U' R2 L F R F' L' U2 R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 15.01
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "OLL 54": {
+        "setup": "r U2 R' U' R U R' U' R U' r'",
+        "reference_top5": [
+          "r U R' U R U' R' U R U2 r'",
+          "y' r U2 R' U' R U R' U' R U' r'",
+          "y' r U r' R U R' U' R U R' U' r U' r'",
+          "y2 l U L' U L U' L' U L U2 l'",
+          "y' x U' L U2 R' U' M U' L' U L U R U R' U' R U' R'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U' r U2 R' U' R U R' U' R U' L'",
+          "solution_stripped": "r U2 R' U' R U R' U' R U' L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 12,
+          "stm_length": 12,
+          "cost": 14.42
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B' r f l U' F' L2 b d' r' B'",
+          "solution_stripped": "B' r f l U' F' L2 b d' r' B'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 55": {
+        "setup": "F R' F' U2 R U R' U R2 U2 R'",
+        "reference_top5": [
+          "y R' F U R U' R2 F' R2 U R' U' R",
+          "y R' F R U R U' R2 F' R2 U' R' U R U R'",
+          "R U2 R2 U' R U' R' U2 F R F'",
+          "r U2 R2 F R F' U2 r' F R F'",
+          "y F U' R2 D R' U2 R D' R2 U F'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U2 R2 U' R U' R' U2 F R F'",
+          "solution_stripped": "R U2 R2 U' R U' R' U2 F R F'",
+          "in_top5": true,
+          "top5_rank": 3,
+          "matched_reference": "R U2 R2 U' R U' R' U2 F R F'",
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 13.52
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "L' f' r f' D' B2 R b U' f' L",
+          "solution_stripped": "L' f' r f' D' B2 R b U' f' L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 56": {
+        "setup": "r U r' R U R' U' R U R' U' r U' r'",
+        "reference_top5": [
+          "r U r' U R U' R' U R U' R' r U' r'",
+          "r U r' U R U' R' M' U R U2 r'",
+          "F R U R' U' R F' r U R' U' r'",
+          "r' U' r U' R' U R U' R' U R r' U r",
+          "f R U R' U' F' R U R' U' R' F R f'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' F' L' F R2 F' U' L U F R'",
+          "solution_stripped": "R' F' L' F R2 F' U' L U F R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 14.9
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "f' E f' D2 B M D2 M f E f",
+          "solution_stripped": "f' E f' D2 B M D2 M f E f",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.0
+        }
+      },
+      "OLL 57": {
+        "setup": "r U R' U' M U R U' R'",
+        "reference_top5": [
+          "R U R' U' M' U R U' r'",
+          "y R U' R' S' R U R' S",
+          "y R U R' S' R U' R' S",
+          "R U R' U' R' r U R U' r'",
+          "y S R' F R S' R' F' R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R L' U R' U' M' U R U'",
+          "solution_stripped": "R L' U R' U' M' U R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 12.67
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "M' u S D' S' u' S u M' S'",
+          "solution_stripped": "M' u S D' S' u' S u M' S'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      }
+    },
+    "PLL": {
+      "Aa": {
+        "setup": "x R2 D2 R U R' D2 R U' R x'",
+        "reference_top5": [
+          "x R' U R' D2 R U' R' D2 R2 x'",
+          "y' x L2 D2 L' U' L D2 L' U L'",
+          "l' U R' D2 R U' R' D2 R2 x'",
+          "y x' R2 D2 R' U' R D2 R' U R' x",
+          "y' r U r' U' r' F r2 U' r' U' r U r' F'"
+        ],
+        "penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "R' F R' B2 l D' l' B2 R2",
+          "solution_stripped": "R' F R' B2 l D' l' B2 R2",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 9.0
+        }
+      },
+      "Ab": {
+        "setup": "x R' U R' D2 R U' R' D2 R2 x'",
+        "reference_top5": [
+          "x R2 D2 R U R' D2 R U' R x'",
+          "y' x L U' L D2 L' U L D2 L2",
+          "y x' R U' R D2 R' U R D2 R2 x",
+          "R' B' R U' R D R' U R D' R2 B R",
+          "y2 x' L2 D2 L U L' D2 L U' L"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R R U R U R' R' U' R' U R' U' R U' R' U2 L U' R' U L' U2",
+          "solution_stripped": "R R U R U R' R' U' R' U R' U' R U' R' U2 L U' R' U L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 22,
+          "stm_length": 22,
+          "cost": 23.54
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "B L' f u2 F' U b l2 B2",
+          "solution_stripped": "B L' f u2 F' U b l2 B2",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 9,
+          "stm_length": 9,
+          "cost": 9.0
+        }
+      },
+      "E": {
+        "setup": "x' D R U R' D' R U' R' D R U' R' D' R U R' x y'",
+        "reference_top5": [
+          "y x' R U' R' D R U R' D' R U R' D R U' R' D' x",
+          "y R' U' R' D' R U' R' D R U R' D' R U R' D R2",
+          "R2 U F' R' U R U' R' U R U' R' U R U' F U' R2",
+          "y x' L' U L D' L' U' L D L' U' L D' L' U L D",
+          "r U R U' r' F R' F' r U R' U' r' F R F'"
+        ],
+        "penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "F": {
+        "setup": "R' U' R U' R' U R U R2 F' R U R U' R' F U R y'",
+        "reference_top5": [
+          "y R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R",
+          "y R' F R f' R' F R2 U R' U' R' F' R2 U R' S",
+          "R' U R U' R2 F' U' F U R F R' F' R2",
+          "y R2 F R F' R' U' F' U F R2 U R' U' R",
+          "M' U2 L F' R U2 r' U r' R2 U2 R2 F'"
+        ],
+        "penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Ga": {
+        "setup": "R' U' R D' U R2 U R' U R U' R U' R2 D",
+        "reference_top5": [
+          "R2 U R' U R' U' R U' R2 D U' R' U R D'",
+          "y R U R' F' R U R' U' R' F R U' R' F R2 U' R' U' R U R' F'",
+          "R2 u R' U R' U' R u' R2 F' U F",
+          "L2 F2 L' U2 L' U2 L F' L' U' L U L F' L2",
+          "R2 u R' U R' U' R u' R2 y' R' U R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U R' U' R' U' R' U R U R' U2 R' U' R U2 L' U R' U' L",
+          "solution_stripped": "R' U R' U' R' U' R' U R U R' U2 R' U' R U2 L' U R' U' L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 21,
+          "stm_length": 21,
+          "cost": 22.54
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Gb": {
+        "setup": "R2 U R' U R' U' R U' R2 D U' R' U R D'",
+        "reference_top5": [
+          "D R' U' R U D' R2 U R' U R U' R U' R2",
+          "R' U' R U D' R2 U R' U R U' R U' R2 D",
+          "y F' U' F R2 u R' U R U' R u' R2",
+          "R' d' F R2 u R' U R U' R u' R2",
+          "R U R' F' R U R' U' R' F R U' R' U2 R U R U' R2 U2 R"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U R R U' R' U' R U R U R U' R U' R U' U' R' U' R U2 L' U R' U' L",
+          "solution_stripped": "R R U' R' U' R U R U R U' R U' R U' U' R' U' R U2 L' U R' U' L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 26,
+          "stm_length": 26,
+          "cost": 27.19
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Gc": {
+        "setup": "D' R U R' U' D R2 U' R U' R' U R' U R2",
+        "reference_top5": [
+          "R2 U' R U' R U R' U R2 D' U R U' R' D",
+          "y2 R2 F2 R U2 R U2 R' F R U R' U' R' F R2",
+          "D R2 U' R U' R U R' U R2 D' U R U' R'",
+          "R2 u' R U' R U R' u R2 f R' f'",
+          "y2 L2 U' L U' L U L' U L2 D' U L U' L' D"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U R' U' R' U' R U R U R R U R' U U L U' R U L'",
+          "solution_stripped": "R' U R' U' R' U' R U R U R R U R' U U L U' R U L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 21,
+          "stm_length": 21,
+          "cost": 21.84
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Gd": {
+        "setup": "R2 U' R U' R U R' U R2 D' U R U' R' D",
+        "reference_top5": [
+          "R U R' U' D R2 U' R U' R' U R' U R2 D'",
+          "D' R U R' U' D R2 U' R U' R' U R' U R2",
+          "R U R' y' R2 u' R U' R' U R' u R2",
+          "y R2 F' R U R U' R' F' R U2 R' U2 R' F2 R2",
+          "y' f R f' R2 u' R U' R' U R' u R2"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U' R' U2 R' U' R' U' R' U R U R L' U2 R U' R' U2 R L",
+          "solution_stripped": "R' U2 R' U' R' U' R' U R U R L' U2 R U' R' U2 R L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 20,
+          "stm_length": 20,
+          "cost": 21.89
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "H": {
+        "setup": "M2 U' M2 U2 M2 U' M2",
+        "reference_top5": [
+          "M2 U M2 U2 M2 U M2",
+          "M2 U' M2 U2 M2 U' M2",
+          "R2 S2 R2 U' R2 S2 R2",
+          "M2 U2 M2 U M2 U2 M2",
+          "M2 U2 M2 U' M2 U2 M2"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U R U2 R' U' R' U' R R U' R2 U2 R2 U2 R'",
+          "solution_stripped": "R U2 R' U' R' U' R R U' R2 U2 R2 U2 R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 15,
+          "stm_length": 15,
+          "cost": 17.21
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "M2 d S2 d2 S2 d M2",
+          "solution_stripped": "M2 d S2 d2 S2 d M2",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "Ja": {
+        "setup": "L' R' U2 R U R' U2 L U' R y'",
+        "reference_top5": [
+          "y2 x R2 F R F' R U2 r' U r U2 x'",
+          "L' U' L F L' U' L U L F' L2 U L",
+          "y R' U L' U2 R U' R' U2 R L",
+          "R U' L' U R' U2 L U' L' U2 L",
+          "y2 r R2 F R F' R U2 r' U r U2 r'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U2 R' L' U2 R U R' U2 L U' R",
+          "solution_stripped": "R' L' U2 R U R' U2 L U' R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 12.89
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "f' r d' B2 u R' u' f2 d2 E'",
+          "solution_stripped": "f' r d' B2 u R' u' f2 d2 E'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 10.0
+        }
+      },
+      "Jb": {
+        "setup": "R U R2 F' R U R U' R' F R U' R'",
+        "reference_top5": [
+          "R U R' F' R U R' U' R' F R2 U' R'",
+          "R U2 R' U' R U2 L' U R' U' L",
+          "r' F R F' r U2 R' U R U2 R'",
+          "L' U R U' L U2 R' U R U2 R'",
+          "R U2 R' U' R U2 r' F R' F' r"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R L U2 R' U' R U2 L' U R'",
+          "solution_stripped": "R L U2 R' U' R U2 L' U R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 10,
+          "stm_length": 10,
+          "cost": 11.54
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Na": {
+        "setup": "R U R' U2 R U R2 F' R U R U' R' F R U' R' U' R U' R'",
+        "reference_top5": [
+          "R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'",
+          "F' R U R' U' R' F R2 F U' R' U' R U F' R'",
+          "R F U' R' U R U F' R2 F' R U R U' R' F",
+          "r' D r U2 r' D r U2 r' D r U2 r' D r U2 r' D r",
+          "z U R' D R2 U' R D' U R' D R2 U' R D' z'"
+        ],
+        "penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Nb": {
+        "setup": "F r' F' r U r U' r2 D' F r U r' F' D r",
+        "reference_top5": [
+          "R' U R U' R' F' U' F R U R' F R' F' R U' R",
+          "r' D' F r U' r' F' D r2 U r' U' r' F r F'",
+          "R' U L' U2 R U' L R' U L' U2 R U' L",
+          "R' U R U' R' F' U' F R U R' U' R U' f R f'",
+          "L' U' L U' L' U' L F L' U' L U L F' L2 U L U2 L' U L"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U L' U2 R U' R' L U L' U2 R U' L U",
+          "solution_stripped": "R' U L' U2 R U' R' L U L' U2 R U' L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 15,
+          "stm_length": 15,
+          "cost": 17.38
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Ra": {
+        "setup": "R U2 R D R' U R D' R' U' R' U R U R' y'",
+        "reference_top5": [
+          "y R U' R' U' R U R D R' U' R D' R' U2 R'",
+          "y R U R' F' R U2 R' U2 R' F R U R U2 R'",
+          "L U2 L' U2 L F' L' U' L U L F L2",
+          "y R U' R' U' R U R' U R' D' R U' R' D R2 U R'",
+          "y2 R U' R2 D' R U R' D R U' R U' R' U R U R'"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U R' R' U' R' U' R U R U R U R U R' U U L U' R U L'",
+          "solution_stripped": "R' R' U' R' U' R U R U R U R U R' U U L U' R U L'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 22,
+          "stm_length": 22,
+          "cost": 22.84
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Rb": {
+        "setup": "R' U R U R' U' R' D' R U R' D R U2 R",
+        "reference_top5": [
+          "R' U2 R U2 R' F R U R' U' R' F' R2",
+          "y R2 F R U R U' R' F' R U2 R' U2 R",
+          "R' U2 R' D' R U' R' D R U R U' R' U' R",
+          "y R' U R U R' U' R' D' R U R' D R U2 R",
+          "y' L' U' L F L' U2 L U2 L F' L' U' L' U2 L"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U R2 U R U R' U' R' U' R' U' R' U' R U' U' L' U R' U' L",
+          "solution_stripped": "R2 U R U R' U' R' U' R' U' R' U' R U' U' L' U R' U' L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 21,
+          "stm_length": 21,
+          "cost": 22.42
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "T": {
+        "setup": "F R U' R' U R U R2 F' R U R U' R'",
+        "reference_top5": [
+          "R U R' U' R' F R2 U' R' U' R U R' F'",
+          "l b d' L' U' F U2 L' U' L' U L U' f' S M r u E U' R'",
+          "R U R' U' R' F R2 U' R' U F' L' U L",
+          "R2 u R2 u' R2 F2 u' F2 u F2",
+          "R2 u' R2 u R2 y R2 u R2 u' R2"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R U' R U R U R U' R' U' R' U' U' R' U' R U2 L' U R' U' L",
+          "solution_stripped": "R U' R U R U R U' R' U' R' U' U' R' U' R U2 L' U R' U' L",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 22,
+          "stm_length": 22,
+          "cost": 23.19
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Ua": {
+        "setup": "M2 U' M' U2 M U' M2",
+        "reference_top5": [
+          "y2 M2 U M U2 M' U M2",
+          "R U R' U R' U' R2 U' R' U R' U R",
+          "y R2 U' S' U2 S U' R2",
+          "y2 R U' R U R U R U' R' U' R2",
+          "M2 U M' U2 M U M2"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R2 U' R' U' R U R U R U' R",
+          "solution_stripped": "R2 U' R' U' R U R U R U' R",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.58
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "M2 U M' U2 M U M2",
+          "solution_stripped": "M2 U M' U2 M U M2",
+          "in_top5": true,
+          "top5_rank": 5,
+          "matched_reference": "M2 U M' U2 M U M2",
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "Ub": {
+        "setup": "M2 U M' U2 M U M2",
+        "reference_top5": [
+          "y2 M2 U' M U2 M' U' M2",
+          "R' U R' U' R' U' R' U R U R2",
+          "R2 U R U R' U' R' U' R' U R'",
+          "y2 R2 U R U R' U' R' U' R' U R'",
+          "y R2 U' S R2 S' R2 U R2"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "R' U R' U' R' U' R' U R U R2",
+          "solution_stripped": "R' U R' U' R' U' R' U R U R2",
+          "in_top5": true,
+          "top5_rank": 2,
+          "matched_reference": "R' U R' U' R' U' R' U R U R2",
+          "etm_length": 11,
+          "stm_length": 11,
+          "cost": 11.58
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "M2 U' M' U2 M U' M2",
+          "solution_stripped": "M2 U' M' U2 M U' M2",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 7,
+          "stm_length": 7,
+          "cost": 7.0
+        }
+      },
+      "V": {
+        "setup": "D2 R' U R D' R2 U' R' U R' U R' D' R U2 R'",
+        "reference_top5": [
+          "R' U R' U' R D' R' D R' U D' R2 U' R2 D R2",
+          "R' U R U' R' f' U' R U2 R' U' R U' R' f R",
+          "R' U R' U' y R' F' R2 U' R' U R' F R F",
+          "y R U' R U R' D R D' R U' D R2 U R2 D' R2",
+          "R2 D' R2 U R2 D U' R D' R D R' U R U' R"
+        ],
+        "penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Y": {
+        "setup": "F R' F' R U R U' R' F R U' R' U R U R' F'",
+        "reference_top5": [
+          "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+          "F R' F R2 U' R' U' R U R' F' R U R' U' F'",
+          "R2 U' R2 U' R2 U F U F' R2 F U' F'",
+          "F R' F' R U R U' R2 U' R U R f' U' f",
+          "R2 U' R2 U' R2 U R2 D' R2 U R2 U' R2 D R2"
+        ],
+        "penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        },
+        "no_penalties": {
+          "solved": false,
+          "solution": null,
+          "solution_stripped": null,
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": null,
+          "stm_length": null,
+          "cost": null
+        }
+      },
+      "Z": {
+        "setup": "M U2 M2 U2 M U' M2 U' M2",
+        "reference_top5": [
+          "M' U' M2 U' M2 U' M' U2 M2",
+          "M2 U M2 U M' U2 M2 U2 M'",
+          "y M' U M2 U M2 U M' U2 M2",
+          "y M2 U' M2 U' M' U2 M2 U2 M'",
+          "y M2 U2 M U M2 U M2 U M"
+        ],
+        "penalties": {
+          "solved": true,
+          "solution": "U' R' U' R U' R U R U' R' U R U R2 U' R' U",
+          "solution_stripped": "R' U' R U' R U R U' R' U R U R2 U' R'",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 17,
+          "stm_length": 17,
+          "cost": 17.58
+        },
+        "no_penalties": {
+          "solved": true,
+          "solution": "U2 M2 u M2 u' S' M2 S",
+          "solution_stripped": "M2 u M2 u' S' M2 S",
+          "in_top5": false,
+          "top5_rank": null,
+          "matched_reference": null,
+          "etm_length": 8,
+          "stm_length": 8,
+          "cost": 8.0
+        }
+      }
+    }
+  }
+}
