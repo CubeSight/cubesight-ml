@@ -1,0 +1,17 @@
+{
+  "step": 134969,
+  "samples": 691041280,
+  "stage": "f2l",
+  "num_syncs": 296,
+  "target_sample_counts": null,
+  "train_loss": 0.11134549111127853,
+  "best_loss": 0.11134549111127853,
+  "lr": 0.000489029582400589,
+  "elapsed_time_seconds": 41138.95960639999,
+  "cumulative_flops": 3.132012101344973e+17,
+  "cumulative_flops_active": 1.648427421760512e+16,
+  "cumulative_flops_target": 2.9671693591689216e+17,
+  "cumulative_pflops": 313.2012101344973,
+  "cumulative_pflops_active": 16.48427421760512,
+  "cumulative_pflops_target": 296.71693591689217
+}

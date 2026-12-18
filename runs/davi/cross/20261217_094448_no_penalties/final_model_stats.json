@@ -1,0 +1,17 @@
+{
+  "step": 10000,
+  "samples": 51200000,
+  "stage": "cross",
+  "num_syncs": 5,
+  "target_sample_counts": null,
+  "train_loss": 0.05089503154158592,
+  "best_loss": 0.05055439464747906,
+  "lr": 0.0004965731370326549,
+  "elapsed_time_seconds": 1185.5190046000002,
+  "cumulative_flops": null,
+  "cumulative_flops_active": null,
+  "cumulative_flops_target": null,
+  "cumulative_pflops": null,
+  "cumulative_pflops_active": null,
+  "cumulative_pflops_target": null
+}
