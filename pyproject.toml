@@ -15,6 +15,7 @@ dependencies = [
     "matplotlib>=3.10.8",
     "numpy>=2.4.3",
     "pandas>=3.1.0",
+    "pycuber>=0.2.2",
     "pywebview>=6.2.1",
     "requests>=2.34.2",
     "rich>=15.0.0",
